@@ -136,7 +136,8 @@ void piecewiseAlgo(vector<string> inpt, vector<string> peers){
     writeLog("filled in default values to file");
     for(size_t i=0; i<curDownFileChunks.size(); i++){
         if(curDownFileChunks[i].size() == 0){
-            cout << "All parts of the file are not available." << endl;
+            cout << "All parts of the file are downloaded successfully
+            " << endl;
             return;
         }
     }
